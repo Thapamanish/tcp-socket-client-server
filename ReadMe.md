@@ -1,6 +1,12 @@
-# TCP Client-Server Application
+# TCP Socket Client and Server
 
-> **Retired.** This Python TCP assignment is preserved with its interactive and single-message examples.
+**Status** · Archived.
+
+Python networking coursework demonstrating a TCP connection, a request, and a response with a simple classroom shift cipher.
+
+## Verified loopback example
+
+In one terminal, run `python3 tcp_server.py`. In another, run `python3 tcp_client.py -m "Hello"`. In the archive smoke test, the server returned `Ifmmp` in encode mode.
 
 A Python TCP sockets exercise with interactive and single-message examples. Start the server with `python tcp_server.py` and, in a second terminal, run `python tcp_client.py -m "Hello World"`. The shift cipher is a classroom encoding example. See the [UDP companion project](https://github.com/Thapamanish/udp-socket-client-server) for a connectionless example.
 
