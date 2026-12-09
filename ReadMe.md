@@ -1,5 +1,7 @@
 # TCP Client-Server Application
 
+> **Retired.** This Python TCP assignment is preserved with its interactive and single-message examples.
+
 A Python TCP sockets exercise with interactive and single-message examples. Start the server with `python tcp_server.py` and, in a second terminal, run `python tcp_client.py -m "Hello World"`. The shift cipher is a classroom encoding example. See the [UDP companion project](https://github.com/Thapamanish/udp-socket-client-server) for a connectionless example.
 
 **Language:** Python 3
